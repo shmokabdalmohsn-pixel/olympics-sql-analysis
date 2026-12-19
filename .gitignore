@@ -1,0 +1,14 @@
+# Downloaded data and the generated database (rebuilt by scripts/build_db.py)
+data/
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Secrets / OS
+.env
+.env.*
+.DS_Store
